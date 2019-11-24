@@ -1,9 +1,11 @@
 Ove nedelje je:
+
   * omogućeno pokretanje animacije pritiskom odgovarajućeg tastera
   * dodate su opcije za tastere koje će kasnije biti implementirane
   * dodata je funkcija za iscrtavanje objekata
 
 Sledeće nedelje je u planu:
+
   * dalji rad na funkcijama za objekte 
   * implementiranje funkcija za kretanje levo/desno i dodatne mogućnosti
 
