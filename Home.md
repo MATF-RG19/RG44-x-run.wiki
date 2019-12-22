@@ -1,12 +1,12 @@
-[Prva nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/Prva-nedelja) 
+[Prva nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/1.-nedelja) 
 
-[Druga nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/Druga-nedelja)
+[Druga nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/2.-nedelja)
 
-[Treća nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/Tre%C4%87a-nedelja)
+[Treća nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/3.-nedelja)
 
-[Četvrta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/%C4%8Cetvrta-nedelja)
+[Četvrta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/4.-nedelja)
 
-[Peta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/Peta-nedelja)
+[Peta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/5.-nedelja)
 
-[Šesta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/%C5%A0esta-nedelja)
+[Šesta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/6.-nedelja)
 
