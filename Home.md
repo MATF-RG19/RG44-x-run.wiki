@@ -8,3 +8,5 @@
 
 [Peta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/Peta-nedelja)
 
+[Šesta nedelja](https://github.com/MATF-RG19/RG44-x-run/wiki/%C5%A0esta-nedelja)
+
